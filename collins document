@@ -1,0 +1,148 @@
+ MY PORTFOLIO
+
+
+Site Structure (Navigations)
+Pages:
+index.html → Home
+
+
+projects.html → My Work
+
+
+about.html → Resume
+
+
+contact.html → Contact
+
+
+Design Approach & Technical Specifications
+ Layout System
+Flexbox: Used for main layouts (Home, Resume, Contact). Ideal for arranging content side-by-side (bio + image).
+
+
+CSS Grid: Used for the Projects page to display project cards in a structured grid.
+
+
+Approach
+Mobile-first design: Built for small screens first, then scaled up for tablets and desktops using media queries.
+
+
+Responsive Breakpoints
+Mobile: 0–639px
+
+
+Tablet: 640–1023px
+
+
+Desktop: 1024px+
+Image Specifications
+Profile image: 300×300px (JPG/PNG)
+
+
+Project screenshots: 800×600px (JPG/PNG, optimized for web)
+
+
+Accessibility Considerations
+All images include descriptive alt text.
+
+
+Proper HTML semantics (<header>, <main>, <section>, <footer>).
+
+
+High color contrast for readability.
+
+
+Form inputs have labels and placeholder text.
+
+Typography
+Font Family: 'Poppins', Arial, sans-serif
+
+
+Headings: Bold (700), uppercase where needed.
+
+
+Body Text: Regular weight (400), easy to read.
+
+
+Buttons & Tags
+Buttons: Rounded corners (border-radius: 8px), dark background, white text, hover darkens by 10%.
+
+
+Tags: Small, pill-shaped with light gray background and black text.
+
+
+HOME PAGE
+Layout: Flexbox — left side for bio, right side for image.
+Content:
+Bio:
+ I am Achuagu Collins, a passionate web developer who enjoys creating functional and visually appealing websites. I specialize in turning ideas into responsive web experiences using HTML, CSS, and Python.
+Image Section:
+A small circular image of Achuagu Collins
+
+
+Caption: Achuagu Collins
+
+RESUME PAGE (about.html)
+Education:
+School Name: Solika Senior High
+
+
+Year Attended: 2024–2025
+
+
+Skills:
+Web Development: HTML, CSS, Wireframing
+
+
+Programming Language: Python
+
+
+Design: Canva
+
+
+Skill Levels:
+HTML/CSS → Intermediate
+
+
+Python → Beginner
+
+
+Canva/Wireframing → Intermediate
+
+PROJECTS PAGE (projects.html)
+Layout: CSS Grid (responsive)
+ Grid Columns:
+1 column on mobile
+
+
+2 columns on tablet
+
+
+3 columns on desktop
+
+
+Example Project:
+ Title: Responsive Portfolio Website
+ Image: project-image.jpg
+ Alt: “Screenshot of Responsive Portfolio Website”
+ Description:
+A responsive website built using HTML and CSS. This project taught me how to use Flexbox for layouts and apply a mobile-first approach to ensure compatibility across devices.
+
+CONTACT PAGE (contact.html)
+Layout: Centered form using Flexbox.
+Form Fields:
+Name (type="text", placeholder: Achuagu Collins)
+
+
+Email (type="email", placeholder: achuagucollinsifeanyi@gmail.com
+
+FINAL PROMPT
+This project is a fully responsive student portfolio website designed and developed by Achuagu Collins, a young and passionate web developer who loves transforming creative ideas into functional and visually appealing web designs.
+The goal of this project is to demonstrate fundamental front-end development skills, focusing on HTML and CSS, modern layout techniques such as Flexbox and Grid, and the principles of mobile-first responsive design.
+
+
+
+
+
+
+
